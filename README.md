@@ -76,13 +76,9 @@ Admin → Assign Role → Assign Modules → User Login → Dynamic Dashboard
 
 ---
 
-## 📸 Screenshots
-(Add screenshots here)
-
----
 
 ## 📦 APK Download
-(Add APK link here)
+(https://drive.google.com/file/d/1CU7Uk6GUrK7H43puW8B11OIwBBKZzXfh/view?usp=sharing)
 
 ---
 
